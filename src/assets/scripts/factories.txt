@@ -122,6 +122,24 @@
   
   {
     "cvars": {
+      "g_ammoRespawn": "10",
+      "g_suddenDeathRespawn": "1",
+      "g_startingWeapons": "515",
+      "timelimit": "15",
+      "g_battleSuitDampen": ".33",
+      "g_overtime": "0",
+      "g_runes": "1"
+    },
+    "author": "UA Dev Team",
+    "description": "Classic CTF with Grapple and Runes.",
+    "basegt": "ctf",
+    "id": "actf",
+    "title": "Arena CTF"
+  },
+  
+  
+  {
+    "cvars": {
       "g_startingHealthBonus": "0",
       "g_startingWeapons": "65",
       "g_instagib": "1",
